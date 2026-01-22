@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Todo App com POO</title>
+   <link rel="stylesheet" href="styles.css">
+</head>
+    <header>  
+          <h1>Poo List</h1>
+    </header>
+<body>
+
+<div class ="fundo">
+    <div class="adicionar-tarefa">
+        <input type="text" id="nova-tarefa" placeholder="Nova tarefa">
+        <button id="btn-adicionar">Adicionar</button>
+    </div>
+<div class="lista-de-tarefas">
+    <ul id="lista-tarefas">
+        <!-- As tarefas aparecem aqui via JavaScript -->
+    </ul>
+</div>
+    <div class="stats">
+        <p>Total: <span id="total">0</span> tarefas</p>
+        <p>Concluídas: <span id="concluidas">0</span></p>
+        <button id="Limpar-Concluídas">Limpar-Concluídas</button>
+    </div>
+</div>
+    <script src="poo.js"></script>
+</body>
+
+</html>
